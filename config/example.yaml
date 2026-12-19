@@ -1,0 +1,21 @@
+mode: research_only
+
+market_data:
+  max_quote_age_ms: 1500
+  reject_out_of_order_events: true
+  require_source_timestamp: true
+
+risk:
+  max_daily_loss_pct: 1.0
+  max_portfolio_exposure_pct: 20.0
+  max_symbol_exposure_pct: 5.0
+  max_open_positions: 3
+  fail_closed: true
+
+execution:
+  live_enabled: false
+  duplicate_submission_protection: true
+  retry_unknown_submission: false
+  require_reconciliation_before_ready: true
+
+# Example placeholders only; not production-ready limits.
